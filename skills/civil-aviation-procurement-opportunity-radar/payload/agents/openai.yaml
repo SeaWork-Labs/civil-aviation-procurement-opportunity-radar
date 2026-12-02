@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "民航招投标采购机会雷达"
+display_name_en: "Civil Aviation Tender & Procurement Opportunity Radar"
+short_description: "发现民用航空行业管理与公共服务的招投标采购机会线索，按公告原文核验。"
+description: "发现民用航空行业管理与公共服务领域的招投标采购机会线索：民航监管与适航审定、航空安全与空防安保、航空气象、通信导航监视与航行情报、民航信息化与监管平台、通用航空管理、民航资质培训与航空油料供应监督；按公告原文核验采购主体、标的类型、技术规格与关键时间；默认全国近30个自然日第1页，分析默认近6个月有限样本，排除机场场道航站楼等基建工程、航空器整机购置运营及民航仅作背景的项目。"
+default_prompt: "使用 $civil-aviation-procurement-opportunity-radar 查询民用航空行业管理与公共服务的招投标采购机会，默认全国近30个自然日第1页，按公告原文核验采购主体、标的类型与关键时间。"
+examples_zh:
+  - "查全国近30天民航监管与适航审定、航空安全与空防安保招投标采购公告，先看第1页。"
+  - "查航空气象、通信导航监视、民航信息化监管平台与通用航空管理项目，区分货物、工程与服务。"
+  - "分析近6个月民航采购公告的地区、标的类型和采购阶段分布，说明样本范围。"
+examples_en:
+  - "Find nationwide civil aviation regulation and airworthiness tender notices from the past 30 days, starting with page one."
+  - "Find aeronautical meteorology, communication navigation surveillance, civil aviation IT and general aviation administration projects, separating goods, construction and services."
+  - "Analyze the regional, subject-type and procurement-stage distribution of civil aviation procurement notices over six months, stating the sample scope."
+interface:
+  display_name: "民航招投标采购机会雷达"
+  short_description: "发现民用航空行业管理与公共服务的招投标采购机会线索，按公告原文核验。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $civil-aviation-procurement-opportunity-radar 查找民用航空行业管理与公共服务的招投标采购机会。"
